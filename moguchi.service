@@ -3,6 +3,7 @@ Description=Django Gunicorn Daemon for Moguchi
 After=network.target
 
 [Service]
+Environment="TZ=Europe/Moscow"
 User=bobreg
 Group=www-data
 Restart=always
